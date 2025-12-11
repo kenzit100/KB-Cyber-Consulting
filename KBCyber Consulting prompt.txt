@@ -1,0 +1,175 @@
+Below is the **written content draft** for these pages based on your structure. 
+---
+
+# Page 1: Home
+**URL:** `/`
+
+**[Hero Section]**
+*   **Headline:** Secure GRC Programs for Teams. Real Cybersecurity Careers for Professionals.
+*   **Subheadline:** KB Cyber Consulting helps small organizations build practical risk and compliance frameworks—and guides aspiring professionals into the GRC and cybersecurity roles of tomorrow.
+*   **CTA Button 1:** For Organizations
+*   **CTA Button 2:** For Professionals
+
+**[Who We Serve]**
+*   **Card 1: Small Teams & Businesses**
+    *   **Text:** You need to pass an audit, assess vendor risk, or build a security program, but you don’t have an enterprise budget. We provide fractional GRC support and risk assessments tailored to your size.
+    *   **Link:** Explore GRC Services →
+*   **Card 2: Career Switchers & Professionals**
+    *   **Text:** You are trying to break into cybersecurity or GRC but feel stuck behind "entry-level" gatekeeping. We provide resume coaching, interview prep, and a strategic roadmap to get you hired.
+    *   **Link:** Explore Career Coaching →
+
+**[Core Services Snapshot]**
+*   **Headline:** How We Help
+*   **List:**
+    *   **Third-Party Risk Management:** Know exactly who you are doing business with.
+    *   **Enterprise Risk Assessments:** Identify your biggest gaps before they become breaches.
+    *   **Compliance Strategy:** Roadmaps for SOC 2, ISO, and internal policy alignment.
+    *   **Career Transition Coaching:** Resumes, LinkedIn optimization, and interview prep that actually works.
+
+**[Why KB Cyber Consulting]**
+*   **Headline:** Practical Security. Honest Guidance.
+*   **Content:** We don’t believe in cookie-cutter templates or generic career advice. Whether you are a business needing to secure data or a person needing to secure a job, we focus on **strategy over fluff**.
+*   **Value Pillars:**
+    *   **Practical:** Solutions that fit your budget and bandwidth.
+    *   **Human:** We speak plain English, not just "compliance speak."
+    *   **Security-First:** We prioritize real risk reduction over box-checking.
+
+**[How to Get Started]**
+1.  **Schedule a Call:** Tell us about your business goals or career hurdles.
+2.  **Get a Plan:** We’ll scope a project or coaching package that fits your needs.
+3.  **Execute:** We get to work building your program or your career path.
+*   **Main CTA:** Work With Us
+
+---
+
+# Page 2: For Organizations (GRC & Compliance)
+**URL:** `/organizations`
+
+**[Hero / Overview]**
+*   **Headline:** Enterprise-Level GRC for Small Teams.
+*   **Subhead:** Build secure, sustainable governance, risk, and compliance programs without the complexity or overhead of a large firm. Designed for startups, SMBs, and lean IT teams.
+
+**[Service Areas]**
+*   **Third-Party Risk Reviews (TPRM)**
+    *   *Problem:* Vendors are often the weakest link in your security chain.
+    *   *Solution:* We review your high-risk vendors, assess their security posture, and give you a "Go/No-Go" recommendation.
+*   **Enterprise Risk Assessments**
+    *   *Problem:* You know you have risks, but you don't know which ones to fix first.
+    *   *Solution:* A structured assessment of your technical, business, and compliance risks with a prioritized roadmap for remediation.
+*   **Compliance Strategy**
+    *   *Problem:* Preparing for SOC 2, HIPAA, or ISO feels chaotic.
+    *   *Solution:* We align your existing processes with compliance frameworks to reduce audit anxiety and create realistic milestones.
+*   **Policy & Procedure Development**
+    *   *Problem:* Your policies are outdated templates that no one reads.
+    *   *Solution:* We write custom, readable policies (Acceptable Use, Incident Response, Access Control) that your team can actually follow.
+
+**[Engagement Models]**
+*   **One-Time Assessment:** A snapshot of your current risk posture.
+*   **Project-Based:** Specific deliverables (e.g., "Build our Vendor Risk Program").
+*   **Fractional GRC Advisory:** Ongoing retainer support to act as your internal GRC lead.
+
+**[Process]**
+1.  **Discovery:** We listen to your business goals.
+2.  **Assessment:** We review your current environment.
+3.  **Strategy:** We present findings and a clear path forward.
+4.  **Support:** We help you implement the changes.
+
+**[CTA]**
+*   **Headline:** Ready to secure your business?
+*   **Button:** Schedule a GRC Consultation
+
+---
+
+# Page 3: For Professionals (Career Coaching)
+**URL:** `/professionals`
+
+**[Hero]**
+*   **Headline:** Breaking Into Cybersecurity Shouldn’t Feel Impossible.
+*   **Subhead:** You don’t need 10 years of experience to get started. You need a strategy. Get the honest feedback and guidance you need to land your first role in GRC or Compliance.
+
+**[Who This Is For]**
+*   **Career Switchers:** Moving from IT Help Desk, Audit, Risk, Healthcare, or Operations.
+*   **New Graduates:** Trying to translate academic knowledge into job offers.
+*   **The Stuck:** You’ve applied to 100+ jobs and haven’t heard back.
+
+**[Core Coaching Components]**
+*   **The "Human-Ready" Resume:** We strip away the fluff and optimize your resume to pass ATS filters while highlighting the *transferable skills* hiring managers actually look for.
+*   **LinkedIn Optimization:** Turn your profile into a magnet for recruiters by optimizing your headline, about section, and skills.
+*   **Interview Prep:** Stop memorizing definitions. We practice behavioral and scenario-based questions so you can think like a GRC Analyst during the interview.
+*   **Strategic Job Search:** Stop "Spray and Pray." Learn how to target the right roles and network effectively.
+
+**[Packages]**
+*   **Starter Package:** Resume Review & LinkedIn Audit.
+*   **Interview Intensive:** 2 Mock Interviews with detailed feedback.
+*   **Full Career Transition:** End-to-end support from resume to offer negotiation.
+
+**[FAQ Snippet]**
+*   *Do I need to be technical?* No. GRC requires analytical thinking and communication, not coding.
+*   *How long does it take?* It varies, but our clients typically see increased interview volume within 4 weeks.
+
+**[CTA]**
+*   **Headline:** Let’s build your career roadmap.
+*   **Button:** Apply for Career Coaching
+
+---
+
+# Page 4: About
+**URL:** `/about`
+
+**[Mission]**
+*   **Headline:** Bridging the Gap.
+*   **Text:** We believe small teams deserve strong security governance, and driven professionals deserve real access to cybersecurity careers.
+
+**[Our Story]**
+*   **Headline:** Why KB Cyber Consulting?
+*   **Text:** After years in the industry, I noticed two glaring issues. First, small businesses were being ignored by major consultancies, leaving them vulnerable. Second, talented people were being locked out of the industry by confusing job descriptions and gatekeeping. KB Cyber Consulting exists to solve both.
+
+**[The Approach]**
+*   **No Gatekeeping:** Knowledge should be shared, not hoarded.
+*   **Honesty:** We will tell you where your security gaps are, and we will tell you if your resume isn't working.
+*   **Pragmatism:** We prioritize what works in the real world over theoretical perfection.
+
+---
+
+# Page 7: Work With Us / Contact
+**URL:** `/contact`
+
+**[Intro]**
+*   **Headline:** Let’s Talk.
+*   **Subhead:** Select your path below to get started.
+
+**[Segmented Options]**
+
+**Option A: "I represent an Organization"**
+*   *Form Fields:*
+    *   Name / Email
+    *   Company Name
+    *   Company Size (1-10, 11-50, 50+)
+    *   What do you need help with? (Dropdown: Third-Party Risk, Compliance Strategy, Risk Assessment, Policy Writing, Other)
+    *   Message: Tell us about your project.
+
+**Option B: "I am a Professional / Job Seeker"**
+*   *Form Fields:*
+    *   Name / Email
+    *   Current Job Title
+    *   Target Job Title (e.g., GRC Analyst)
+    *   What is your biggest hurdle? (Dropdown: Resume, Getting Interviews, Passing Interviews, No Experience)
+    *   Message: Tell us about your career goals.
+
+**[Direct Contact]**
+*   Email: hello@kbcyberconsulting.com
+*   LinkedIn: [Link to Profile]
+
+---
+
+### Technical & SEO Recommendations (Bonus)
+
+1.  **Meta Titles:**
+    *   Home: *KB Cyber Consulting | GRC Services & Cybersecurity Career Coaching*
+    *   Organizations: *Fractional GRC & Third-Party Risk Management for Small Business*
+    *   Professionals: *Cybersecurity Career Coaching & Resume Review for GRC Roles*
+2.  **Images:**
+    *   Use imagery that bridges the gap. For "Organizations," use clean, modern office aesthetic (whiteboards, meetings). For "Professionals," use images of people working on laptops, focus, and success/handshakes.
+3.  **Lead Magnet Strategy:**
+    *   On the **Organizations** page, offer a downloadable PDF: *"The 10-Point Vendor Risk Checklist for Small Teams."*
+    *   On the **Professionals** page, offer a downloadable PDF: *"5 Keywords Every GRC Resume Needs."*
